@@ -1,0 +1,85 @@
+{
+	"geode": "4.6.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "yourname.void-menu",
+	"name": "Void Menu",
+	"version": "v1.7.0",
+	"developer": "YourName",
+	"description": "Black & purple mod menu: noclip, speedhack, hitboxes, rainbow icons, HUD, icon unlock and more",
+	"settings": {
+		"noclip":           { "type": "bool", "default": false, "name": "Noclip" },
+		"noclip-flash":     { "type": "bool", "default": true,  "name": "Noclip flash" },
+		"speedhack":        { "type": "bool", "default": false, "name": "Speedhack" },
+		"speed": {
+			"type": "float", "default": 1.0, "min": 0.1, "max": 5.0,
+			"name": "Speed",
+			"control": { "slider": true, "slider-step": 0.05 }
+		},
+		"safe-mode":        { "type": "bool", "default": true,  "name": "Safe mode" },
+		"no-death-effect":  { "type": "bool", "default": false, "name": "No death effect" },
+		"jump-hack":        { "type": "bool", "default": false, "name": "Jump hack" },
+		"auto-clicker":     { "type": "bool", "default": false, "name": "Auto clicker" },
+		"speed-audio":      { "type": "bool", "default": false, "name": "Speedhack audio" },
+
+		"hitboxes":         { "type": "bool", "default": false, "name": "Show hitboxes" },
+		"rainbow-icon":     { "type": "bool", "default": false, "name": "Rainbow icon" },
+		"rainbow-trail":    { "type": "bool", "default": false, "name": "Rainbow trail" },
+		"no-shake":         { "type": "bool", "default": false, "name": "No camera shake" },
+		"no-mirror":        { "type": "bool", "default": false, "name": "No mirror portals" },
+		"accurate-percent": { "type": "bool", "default": false, "name": "Accurate percentage" },
+		"hide-progress":    { "type": "bool", "default": false, "name": "Hide progress bar" },
+		"hide-attempts":    { "type": "bool", "default": false, "name": "Hide attempts" },
+		"hide-icon":        { "type": "bool", "default": false, "name": "Hide icon" },
+		"hide-ground":      { "type": "bool", "default": false, "name": "Hide ground" },
+		"hide-ui":          { "type": "bool", "default": false, "name": "Hide UI" },
+
+		"no-trail":         { "type": "bool", "default": false, "name": "No trail" },
+		"no-wave-trail":    { "type": "bool", "default": false, "name": "No wave trail" },
+		"no-ghost":         { "type": "bool", "default": false, "name": "No ghost trail" },
+		"no-particles":     { "type": "bool", "default": false, "name": "No player particles" },
+		"layout-mode":      { "type": "bool", "default": false, "name": "Layout mode" },
+		"layout-bg":        { "type": "bool", "default": true,  "name": "Layout dark background" },
+
+		"show-status":      { "type": "bool", "default": true,  "name": "Cheat indicator" },
+		"show-fps":         { "type": "bool", "default": false, "name": "FPS counter" },
+		"show-cps":         { "type": "bool", "default": false, "name": "CPS counter" },
+		"show-accuracy":    { "type": "bool", "default": false, "name": "Noclip accuracy" },
+		"show-attempts":    { "type": "bool", "default": false, "name": "Session attempts" },
+		"show-session":     { "type": "bool", "default": false, "name": "Session timer" },
+		"show-clock":       { "type": "bool", "default": false, "name": "Clock" },
+		"rainbow-hud":      { "type": "bool", "default": false, "name": "Rainbow HUD" },
+		"show-best":        { "type": "bool", "default": false, "name": "Best run" },
+		"show-level":       { "type": "bool", "default": false, "name": "Level info" },
+		"cheat-indicator":  { "type": "bool", "default": true,  "name": "Cheat indicator dot" },
+		"indicator-pos": {
+			"type": "int", "default": 1, "min": 0, "max": 3,
+			"name": "Indicator corner",
+			"description": "0 bottom left, 1 bottom right, 2 top left, 3 top right"
+		},
+
+		"unlock-icons":     { "type": "bool", "default": false, "name": "Unlock all icons" },
+		"practice-music":   { "type": "bool", "default": false, "name": "Practice music hack" },
+		"quick-restart":    { "type": "bool", "default": false, "name": "R to restart" },
+		"hide-launcher":    { "type": "bool", "default": false, "name": "Hide main menu button" },
+		"fps-unlock":       { "type": "bool", "default": false, "name": "FPS unlock" },
+		"fps-value": {
+			"type": "int", "default": 240, "min": 30, "max": 1000,
+			"name": "FPS limit",
+			"control": { "arrows": true, "arrow-step": 10, "big-arrows": true, "big-arrow-step": 60 }
+		},
+
+		"theme": {
+			"type": "int", "default": 0, "min": 0, "max": 8,
+			"name": "Theme",
+			"description": "0 Void, 1 Crimson, 2 Ocean, 3 Toxic, 4 Sunset, 5 Sakura, 6 Gold, 7 Mono, 8 New Year"
+		},
+		"menu-glow":        { "type": "bool", "default": true,  "name": "Menu glow" },
+		"theme-hud":        { "type": "bool", "default": true,  "name": "HUD uses theme color" },
+		"snowfall":         { "type": "bool", "default": false, "name": "Snowfall" }
+	}
+}
